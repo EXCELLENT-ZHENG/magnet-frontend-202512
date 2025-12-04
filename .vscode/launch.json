@@ -5,7 +5,8 @@
         "type": "pwa-chrome",
         "request": "launch",
         "name": "Debug Vue App",
-        "url": "http://localhost:5173", 
+        //"url": "http://localhost:5173", 
+        "url": "http://localhost:8080", 
         "webRoot": "${workspaceFolder}/src",
         "sourceMapPathOverrides": {
           "../*": "${webRoot}/*",
