@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "type": "pwa-chrome",
+        "request": "launch",
+        "name": "Debug Vue App",
+        "url": "http://localhost:5173", 
+        "webRoot": "${workspaceFolder}/src",
+        "sourceMapPathOverrides": {
+          "../*": "${webRoot}/*",
+          "/@fs/*": "${webRoot}/*" 
+        }
+      }
+    ]
+  }
